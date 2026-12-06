@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋, I'm Nikesh Sharnagat
 
-<!--
-**Nikeshsharnagat69-ns/Nikeshsharnagat69-ns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Full Stack Python Developer | AI Enthusiast | Software Developer**
 
-Here are some ideas to get you started:
+I'm a Full Stack Python Development student passionate about building modern web applications, AI-powered solutions, and practical software projects. I enjoy learning new technologies and solving real-world problems through coding.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Currently pursuing Full Stack Development in Python
+- 🔭 Building web applications and AI-powered projects
+- 🌱 Learning Python, Django, Flask, REST APIs & Database Management
+- 💡 Interested in Backend Development, Artificial Intelligence & Web Development
+- 👯 Open to collaborating on Python and AI projects
+- ⚡ Passionate about turning ideas into real-world applications.
+
+## 💻 Tech Stack
+
+**Programming Languages**
+- Python | C | C++ | Java
+
+**Frontend Development**
+- HTML5 | CSS3 | JavaScript
+
+**Backend Development**
+- Python | Flask | Django | REST APIs
+
+**Database**
+- MySQL | Google Sheets
+
+**Tools & Platforms**
+- Git | GitHub | VS Code | Canva | Figma
+
+## 🚀 Featured Projects
+
+- 🤖 AI Smart Chatbot – AI-powered chatbot application.
+- 🎓 CodeLine AI Chatbot – Course information and admission enquiry chatbot.
+- 🌐 Web Development Projects – Responsive websites and web applications.
+
+## 📌 Current Focus
+
+- 🐍 Full Stack Python Development
+- 🌐 Frontend & Backend Development
+- 🗄️ Database Management
+- 🤖 Artificial Intelligence Integration
+- 🚀 Building Real-World Projects
+
+⭐ Thanks for visiting my GitHub profile!
