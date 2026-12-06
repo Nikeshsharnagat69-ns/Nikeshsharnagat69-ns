@@ -26,7 +26,6 @@
 - 🐍 Python
 - © C
 - ⚡ C++
-- ☕ Java
 
 ### 🎨 Frontend Development
 
